@@ -1,3 +1,2 @@
 -Learn Git basics
-- Set Git repository
 -Practice Git Branching
